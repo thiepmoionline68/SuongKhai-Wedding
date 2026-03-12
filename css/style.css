@@ -667,8 +667,7 @@ main{
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-family: var(--script-font);
-    font-size: var(--title-fs);
+    font-size: 50px;
     text-align: center;
 }
 .banner-name .groom_name, .banner-name .bride_name {
@@ -764,7 +763,7 @@ main{
 }
 .about-body h3 {
     font-size: var(--title-fs);
-    font-family: var(--secondary-font);
+  
 }
 
 
